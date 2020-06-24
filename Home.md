@@ -1,1 +1,7 @@
-Welcome to the foo-game wiki!
+# Monument Platformer Wiki
+
+This is the wiki.
+
+## Pages
+
+- [Building](./Building)
