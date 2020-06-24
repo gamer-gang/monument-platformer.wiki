@@ -10,6 +10,8 @@ Jump to specific OS:
 - [Windows](#windows)
 - [macOS](#macos)
 
+---
+
 ### Linux
 
 #### Git
